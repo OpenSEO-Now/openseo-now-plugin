@@ -1,15 +1,15 @@
 {
-  "name": "openseo-now",
-  "displayName": "OpenSEO Now",
+  "name": "outnamed",
+  "displayName": "Outnamed",
   "version": "1.0.0",
   "description": "Read AI-visibility reports and run audits: who ChatGPT, Gemini and Google AI name for a brand's buying questions.",
   "author": {
-    "name": "OpenSEO Now",
-    "url": "https://openseo.now"
+    "name": "Outnamed",
+    "url": "https://outnamed.co"
   },
-  "homepage": "https://openseo.now/agents",
+  "homepage": "https://outnamed.co/agents",
   "license": "MIT",
-  "privacyPolicyUrl": "https://openseo.now/privacy",
+  "privacyPolicyUrl": "https://outnamed.co/privacy",
   "keywords": [
     "ai visibility",
     "geo",
@@ -20,8 +20,8 @@
     "brand monitoring",
     "agencies"
   ],
-  "repository": "https://github.com/OpenSEO-Now/openseo-now-plugin",
-  "supportUrl": "mailto:hello@openseo.now",
-  "documentationUrl": "https://openseo.now/agents",
-  "termsOfServiceUrl": "https://openseo.now/terms"
+  "repository": "https://github.com/outnamed/outnamed-plugin",
+  "supportUrl": "mailto:hello@outnamed.co",
+  "documentationUrl": "https://outnamed.co/agents",
+  "termsOfServiceUrl": "https://outnamed.co/terms"
 }
