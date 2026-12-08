@@ -9,5 +9,19 @@
   },
   "homepage": "https://openseo.now/agents",
   "license": "MIT",
-  "privacyPolicyUrl": "https://openseo.now/privacy"
+  "privacyPolicyUrl": "https://openseo.now/privacy",
+  "keywords": [
+    "ai visibility",
+    "geo",
+    "seo",
+    "chatgpt",
+    "gemini",
+    "ai overviews",
+    "brand monitoring",
+    "agencies"
+  ],
+  "repository": "https://github.com/OpenSEO-Now/openseo-now-plugin",
+  "supportUrl": "mailto:hello@openseo.now",
+  "documentationUrl": "https://openseo.now/agents",
+  "termsOfServiceUrl": "https://openseo.now/terms"
 }
